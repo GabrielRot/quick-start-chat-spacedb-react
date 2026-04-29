@@ -1,0 +1,8 @@
+D:\Gabriel\Documents\SpaceTimeDB\quickstart-chat\spacetimedb\target\debug\deps\spacetimedb_query_builder-13bc1dde1fe5de55.d: C:\Users\Gabriel\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spacetimedb-query-builder-2.1.0\src\lib.rs C:\Users\Gabriel\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spacetimedb-query-builder-2.1.0\src\expr.rs C:\Users\Gabriel\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spacetimedb-query-builder-2.1.0\src\join.rs C:\Users\Gabriel\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spacetimedb-query-builder-2.1.0\src\table.rs
+
+D:\Gabriel\Documents\SpaceTimeDB\quickstart-chat\spacetimedb\target\debug\deps\libspacetimedb_query_builder-13bc1dde1fe5de55.rmeta: C:\Users\Gabriel\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spacetimedb-query-builder-2.1.0\src\lib.rs C:\Users\Gabriel\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spacetimedb-query-builder-2.1.0\src\expr.rs C:\Users\Gabriel\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spacetimedb-query-builder-2.1.0\src\join.rs C:\Users\Gabriel\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spacetimedb-query-builder-2.1.0\src\table.rs
+
+C:\Users\Gabriel\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spacetimedb-query-builder-2.1.0\src\lib.rs:
+C:\Users\Gabriel\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spacetimedb-query-builder-2.1.0\src\expr.rs:
+C:\Users\Gabriel\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spacetimedb-query-builder-2.1.0\src\join.rs:
+C:\Users\Gabriel\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\spacetimedb-query-builder-2.1.0\src\table.rs:
